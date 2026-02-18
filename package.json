@@ -18,7 +18,7 @@
     "bson": "^6.10.4",
     "cbor-x": "^1.6.0",
     "cbor2": "^2.0.1",
-    "fast-xml-parser": "^5.2.5",
+    "fast-xml-parser": "^5.3.6",
     "ion-js": "^5.2.1",
     "msgpackr": "^1.11.4",
     "protobufjs": "^7.5.3",
